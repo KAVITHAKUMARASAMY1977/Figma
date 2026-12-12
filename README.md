@@ -1,5 +1,5 @@
-# Ex08 Event Registration Web Application
-## Date:
+# Ex09 Event Registration Web Application
+## Date: 11.12.2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -37,7 +37,9 @@ Select the specific frame while generating code using Anima plugin.
 
 
 ## OUTPUT:
-
+![alt text](<Screenshot 2026-12-11 184156.png>) 
+![alt text](<Screenshot 2026-12-11 184207.png>) 
+![alt text](<Screenshot 2026-12-11 184249.png>)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
