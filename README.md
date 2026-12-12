@@ -83,7 +83,7 @@ Select the specific frame while generating code using Anima plugin.
 </body>
 </html>
 
-
+```
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-11 184156.png>) 
 ![alt text](<Screenshot 2026-12-11 184207.png>) 
