@@ -34,6 +34,54 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
+
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><div class="text-wrapper" >saveetha engineering college</div>
+<div class="rectangle" ></div>
+<div class="div" >login</div>
+<img class="screenshot" src="img/screenshot-2026-12-11-134813-1.png" />
+<div class="text-wrapper-2" >WELCOME</div></div>
+</body>
+</html>
+
+
+       <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><img class="rectangle" src="img/rectangle-6.svg" />
+<div class="text-wrapper" >login successfull</div>
+<div class="div" >Thank You</div></div>
+</body>
+</html>
+
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><p class="name-mob-no-email" >name : ................<br/><br/>mob no : .............<br/><br/>email : .................<br/><br/>DOB :&nbsp;&nbsp;..................&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/><br/>address : .............&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br/><br/>department : .......</p>
+<div class="text-wrapper" >submit</div></div>
+</body>
+</html>
 
 
 ## OUTPUT:
